@@ -1,6 +1,6 @@
 {
   "name": "api-opener",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Design your API easily with Swagger Open-Api specification.",
   "private": "true",
   "keywords": ["api", "swagger", "openapi", "specification", "design", "documentation"],
@@ -40,7 +40,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/talkohavy/api-opener"
+    "url": "git+https://github.com/talkohavy/api-opener.git"
   },
   "author": "Tal Kohavy",
   "license": "MIT",

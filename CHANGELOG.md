@@ -1,5 +1,11 @@
 # api-opener
 
+## 2.0.1
+
+### Patch Changes
+
+- props of addIdParamToPath are now optional
+
 ## 2.0.0
 
 ### Major Changes
