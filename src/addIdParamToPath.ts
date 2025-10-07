@@ -35,8 +35,8 @@ export type AddIdParamToPathProps = {
  * });
  * ```
  */
-export function addIdParamToPath(props: AddIdParamToPathProps): SwaggerParameter {
-  const { description, schema } = props;
+export function addIdParamToPath(props?: AddIdParamToPathProps): SwaggerParameter {
+  const { description, schema } = props ?? {};
 
   return {
     name: 'id',
